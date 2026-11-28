@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "server.js",
   "dependencies": {
-    "bl": "~0.9.1",
+    "bl": "~7.0.19",
     "hyperquest": "~0.3.0"
   },
   "scripts": {
